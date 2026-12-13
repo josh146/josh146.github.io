@@ -23,8 +23,9 @@ length of the fry without worrying about overcooking the chicken).
 ### Cabbage slaw
 
 * 1 small taiwanese cabbage or wombok
-* 1 tbsp kewpie mayo
 * 1/2 lemon (juiced)
+* 1 tbsp kewpie mayo (optional)
+
 * 1 tbsp chilli crisp
 * Salt
 
@@ -32,9 +33,13 @@ length of the fry without worrying about overcooking the chicken).
 
 ### Cabbage slaw
 
-1. Cut the cabbage in half, and remove the core. Using a sharp knife, thinly slice the cabbage (you could also use a mandolin).
+1. Cut the cabbage in half, and remove the core. Using a sharp knife, thinly slice the cabbage (you
+   could also use a mandolin).
 
-1. Add the cabbage to a 
+1. Add the cabbage to a bowl with salt. Lightly scrunch the sliced cabbage in your hand to
+   bruise it, and leave it to brine.
+
+1. Add the mayo
 
 ### Chicken katsu
 
