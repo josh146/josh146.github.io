@@ -34,7 +34,9 @@ flavour. If you would like it more smokey, you could choose to also smoke the ch
    fill with smoke from your cold smoking gun. Use a mellower wood chip, such as oak or applewood,
    rather than something too strong like hickory. Seal, and leave for 10 minutes --- repeat 3 times.
 
-1. Warm 250ml of the cream with the cocoa powder in a medium saucepan, whisking to thorou
+1. Warm 250ml of the cream with the cocoa powder in a medium saucepan, whisking to thoroughly blend the cocoa. Bring to a boil, then lower the heat and simmer for 30 seconds, whisking constantly.
+
+2. Remove from the heat and add the chopped choco
 
 1. Add the sugar, milk, and a pinch of salt to the saucepan. Using a paring knife scrape the vanilla
 seeds from the pod into the milk mixture, and add the pod as well. Warm the mixture on medium heat.
