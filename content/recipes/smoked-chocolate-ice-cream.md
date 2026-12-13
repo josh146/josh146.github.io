@@ -24,7 +24,7 @@ flavour. If you would like it more smokey, you could choose to also smoke the ch
 * 140g unsweetened or semisweet dark chocolate (chopped)
 * 5 large egg yolks
 * 1 tsp vanilla extract
-* A pinch of salt![20261212 195949](/images/recipes/20261212-195949.jpg)
+* A pinch of salt![20261212 195949](/images/recipes/smoked-chocolate-ice-cream.jpg)
 
 ## Instructions
 
