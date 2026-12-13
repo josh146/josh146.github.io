@@ -7,7 +7,7 @@ Servings: 4 servings
 Sticky: true
 Image: /images/recipes/chicken-katsu.jpg
 
-A deliciously crunchy chicken cutlet --- I prefer using boneless chicken leg quarters (or thighs) just because of 
+A deliciously crunchy chicken cutlet --- I prefer using boneless chicken leg quarters (or thighs) just because of how juicy the meat stays (unlike breast, you can be a bit more relaxed about the length of the fry witho))
 
 ## Ingredients
 
