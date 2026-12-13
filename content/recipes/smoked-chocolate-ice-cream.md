@@ -9,7 +9,8 @@ Sticky: true
 Image: /images/recipes/smoked-chocolate-ice-cream.jpg
 
 A smokey, dark, bittersweet chocolate ice cream that has the texture almost of mousse. Based on
-David Lebovitz's [chocolate ice cream recipe](/cookbooks?recipe=Chocolate+ice+cream&book=The+Perfect+Scoop&tags=hide), the smoke brings
+David Lebovitz's [chocolate ice cream
+recipe](/cookbooks?recipe=Chocolate+ice+cream&book=The+Perfect+Scoop&tags=hide), the smoke brings
 almost an ethereal, campfire-like quantity to the ice cream.
 
 In this recipe only the cream is smoked and then diluted and combined with the other ice cream base
@@ -29,7 +30,11 @@ flavour. If you would like it more smokey, you could choose to also smoke the ch
 
 ## Instructions
 
-1. Place the heavy cream in a shallow dish. Place in a ziplock bag (or cover with clingfilm), and fill with smoke from your cold smoking gun. Use a mellower wood chip, such as oak or applewood, rather than something too strong like hickory. Seal, and leave for 10 minutes --- repeat 
+1. Place the heavy cream in a shallow dish. Place in a ziplock bag (or cover with clingfilm), and
+   fill with smoke from your cold smoking gun. Use a mellower wood chip, such as oak or applewood,
+   rather than something too strong like hickory. Seal, and leave for 10 minutes --- repeat 3 times.
+
+1. Warm 250ml of the cream with the cocoa powder in a medium saucepan, whisking to thorou
 
 1. Add the sugar, milk, and a pinch of salt to the saucepan. Using a paring knife scrape the vanilla
 seeds from the pod into the milk mixture, and add the pod as well. Warm the mixture on medium heat.
