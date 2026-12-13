@@ -14,7 +14,7 @@ length of the fry without worrying about overcooking the chicken).
 ## Ingredients
 
 * Vegetable oil for frying
-* 
+* 4 boneless chicken leg quarters or thighs (pounded for )
 ## Instructions
 
 1. First step
