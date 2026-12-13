@@ -1,6 +1,6 @@
 book: "Tartine Bread"
 author: "Chad Robertson"
-cover: "https://f8383f377ae0dbf72580-915d22ed3472915dfddff20d58b567d0.ssl.cf1.rackcdn.com/tartine-bread-81302l1.jpg"
+cover: "https://d1gnhoaeqcuz1t.cloudfront.net/books/tartine-bread-81302l1.jpg"
 recipes:
   - title: "Basic country bread"
     ingredients: ["whole wheat flour", "all-purpose flour"]
