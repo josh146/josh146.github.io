@@ -14,7 +14,10 @@ length of the fry without worrying about overcooking the chicken).
 ## Ingredients
 
 * Vegetable oil for frying
-* 4 boneless chicken leg quarters or thighs (pounded for )
+* 4 boneless chicken leg quarters or thighs (pounded for equal thickness)
+* 2 large eggs (beaten)
+* 
+
 ## Instructions
 
 1. First step
