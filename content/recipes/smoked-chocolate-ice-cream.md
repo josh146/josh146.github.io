@@ -36,7 +36,7 @@ flavour. If you would like it more smokey, you could choose to also smoke the ch
 
 1. Warm 250ml of the cream with the cocoa powder in a medium saucepan, whisking to thoroughly blend the cocoa. Bring to a boil, then lower the heat and simmer for 30 seconds, whisking constantly.
 
-2. Remove from the heat and add the chopped choco
+2. Remove from the heat and add the chopped chocolate. Leave for a few minutes, and then stir gently to ensure the chocolate is fully melted and the mixture is smooth[ref]If the chocolate seizes (that is, it doesn't melt smoothly and the mixture looks grainy), you can use an immersion blender.[/ref]. Pour the mixture into a large bowl, scraping down the saucepan thorou
 
 1. Add the sugar, milk, and a pinch of salt to the saucepan. Using a paring knife scrape the vanilla
 seeds from the pod into the milk mixture, and add the pod as well. Warm the mixture on medium heat.
