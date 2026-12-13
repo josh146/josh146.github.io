@@ -11,7 +11,12 @@ A deliciously crunchy chicken cutlet --- I prefer using boneless chicken leg qua
 just because of how juicy the meat stays (unlike breast, you can be a bit more relaxed about the
 length of the fry without worrying about overcooking the chicken).
 
+You can serve this traditionally with rice, [[miso soup]], cabbage salad, and small dishes of salt,
+sesame seeds, and tonkatsu sauce for dipping. Or, you could serve this between
+[[sourdough shokupan]] for a katsu sando.
 
+![20261130 191316](/images/recipes/20261130-191316.jpg)
+![20261129 184143](/images/recipes/20261129-184143.jpg)
 
 ## Ingredients
 
