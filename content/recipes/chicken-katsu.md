@@ -25,12 +25,14 @@ length of the fry without worrying about overcooking the chicken).
 * 1 small taiwanese cabbage or wombok
 * 1 tbsp kewpie mayo
 * 1/2 lemon (juiced)
-* 1 tbsp 
+* 1 tbsp chilli crisp
 * Salt
 
 ## Instructions
 
 ### Cabbage slaw
+
+1. Cut the cabbage in half, and remove 
 
 ### Chicken katsu
 
