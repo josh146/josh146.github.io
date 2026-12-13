@@ -14,6 +14,7 @@ the smoke brings almost an ethereal, campfire-like quantity to the ice cream.
 In this recipe only the cream is smoked and then diluted and combined with the other ice cream base
 ingredients; this helps to balance the smokiness and make sure it doesn't overpower the chocolate
 flavour. If you would like it more smokey, you could choose to also smoke the chopped up chocolate.
+Serve by itself, or with some olive oil and smoked sea salt flakes.
 
 ## Ingredients
 
