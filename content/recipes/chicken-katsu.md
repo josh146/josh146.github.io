@@ -22,7 +22,10 @@ length of the fry without worrying about overcooking the chicken).
 
 ### Cabbage slaw
 
-* 1 small tai
+* 1 small taiwanese cabbage or wombok
+* kewpie mayo
+* lemon juice
+* 
 
 ## Instructions
 
