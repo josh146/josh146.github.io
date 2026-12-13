@@ -32,7 +32,9 @@ length of the fry without worrying about overcooking the chicken).
 
 ### Cabbage slaw
 
-1. Cut the cabbage in half, and remove 
+1. Cut the cabbage in half, and remove the core. Using a sharp knife, thinly slice the cabbage (you could also use a mandolin).
+
+1. Add the cabbage to a 
 
 ### Chicken katsu
 
