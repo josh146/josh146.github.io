@@ -1,7 +1,7 @@
 Title: Chicken katsu
 Slug: chicken-katsu
 Date: 2026-12-12
-Category:
+Category: japanese
 Time:
 Servings:
 Tags:
