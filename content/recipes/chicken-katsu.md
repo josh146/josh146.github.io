@@ -15,8 +15,10 @@ You can serve this traditionally with rice, [[miso soup]], cabbage salad, and sm
 sesame seeds, and tonkatsu sauce for dipping. Or, you could serve this between
 [[sourdough shokupan]] for a katsu sando.
 
-![20261130 191316](/images/recipes/chicken-katsu.jpg)
-![20261129 184143](/images/recipes/20261129-184143.jpg)
+<div class="recipe-image">
+<img src="/images/recipes/chicken-katsu.jpg">
+<img src="/images/recipes/katsu-sando.jpg">
+</div>
 
 ## Ingredients
 
