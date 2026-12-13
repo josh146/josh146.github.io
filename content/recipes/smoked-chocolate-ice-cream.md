@@ -31,11 +31,11 @@ flavour. If you would like it more smokey, you could choose to also smoke the ch
 ## Instructions
 
 1. Place the heavy cream in a shallow dish. Place in a ziplock bag (or cover with clingfilm), and
-   fill with smoke from your cold smoking gun. Use a mellower wood chip, such as oak or applewood,
-   rather than something too strong like hickory. Seal, and leave for 10 minutes --- repeat 3 times.
+fill with smoke from your cold smoking gun. Use a mellower wood chip, such as oak or applewood,
+rather than something too strong like hickory. Seal, and leave for 10 minutes --- repeat 3 times.
 
 1. Warm 250ml of the cream with the cocoa powder in a medium saucepan, whisking to thoroughly blend
-   the cocoa. Bring to a boil, then lower the heat and simmer for 30 seconds, whisking constantly.
+the cocoa. Bring to a boil, then lower the heat and simmer for 30 seconds, whisking constantly.
 
 1. Remove from the heat and add the chopped chocolate. Leave for a few minutes, and then stir gently
 to ensure the chocolate is fully melted and the mixture is smooth[ref]If the chocolate seizes
@@ -52,8 +52,8 @@ saucepan.
 1. Cook over low heat, stirring constantly and scraping the bottom with a heat-resistant spatula
 until the custard thickens enough to coat the spatula.
 
-1. Strain the custard into a bowl with the heavy cream. Stir until cool, add the vanilla extract,
-then refrigerate to chill thoroughly, preferably overnight.
+1. Strain the custard into the bowl with the chocolate ganache. Stir until cool, add the vanilla extract,
+then refrigerate to chill thoroughly, preferably overnight[ref]Due to the chocolate, this creme anglais will be [/ref].
 
 1. Remove the vanilla bean and freeze the custard in your ice cream maker according to the
 manufacturer’s instructions.
