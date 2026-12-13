@@ -11,6 +11,8 @@ A deliciously crunchy chicken cutlet --- I prefer using boneless chicken leg qua
 just because of how juicy the meat stays (unlike breast, you can be a bit more relaxed about the
 length of the fry without worrying about overcooking the chicken).
 
+
+
 ## Ingredients
 
 * Vegetable oil for frying
@@ -19,19 +21,21 @@ length of the fry without worrying about overcooking the chicken).
 * 1-2 cups panko breadcrumbs
 * 1/2 cup plain flour
 * 1/2 cup potato or rice flour
+* Tonkatsu sauce
 
-### Cabbage slaw
+### Cabbage salad
 
 * 1 small taiwanese cabbage or wombok
-* 1/2 lemon (juiced)
-* 1 tbsp kewpie mayo (optional)
-
-* 1 tbsp chilli crisp
+* 1 tbsp lemon juice (or rice vinegar)
+* 1 tbsp kewpie mayo
+* 1 tbsp chilli crisp (optional)
+* 1 tsp toasted sesame oil
+* Toasted sesame seeds (optional)
 * Salt
 
 ## Instructions
 
-### Cabbage slaw
+### Cabbage salad
 
 1. Cut the cabbage in half, and remove the core. Using a sharp knife, thinly slice the cabbage (you
    could also use a mandolin).
@@ -39,7 +43,8 @@ length of the fry without worrying about overcooking the chicken).
 1. Add the cabbage to a bowl with salt. Lightly scrunch the sliced cabbage in your hand to
    bruise it, and leave it to brine.
 
-1. Add the mayo
+1. Add the mayo, lemon juice (or vinegar), chilli crisp, sesame oil (and seeds, if using), and set
+   aside.
 
 ### Chicken katsu
 
@@ -58,8 +63,8 @@ length of the fry without worrying about overcooking the chicken).
    minutes. The chicken should have an internal temperature of approximately 65ºC when done.
    Remove and rest on a wire rack
 
-   
+### To serve
 
-## Notes
+1. Slice the chicken cutlets, and drizzle with the tonkatsu sauce. Serve alongside steamed rice and
+   the cabbage salad.
 
-* Any notes
