@@ -18,7 +18,14 @@ flavour. If you would like it more smokey, you could choose to also smoke the ch
 
 ## Ingredients
 
-* 
+* 250ml whole milk
+* 500ml heavy cream
+* 150g sugar
+* 3 tbsp Dutch-processed cocoa powder
+* 140g unsweetened or semisweet dark chocolate (chopped)
+* 5 large egg yolks
+* 1 tsp vanilla extract
+* A pinch of salt
 
 ## Instructions
 
