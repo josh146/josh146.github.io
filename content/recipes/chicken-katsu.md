@@ -14,13 +14,17 @@ length of the fry without worrying about overcooking the chicken).
 ## Ingredients
 
 * Vegetable oil for frying
-* 4 boneless chicken leg quarters or thighs (pounded for equal thickness)
+* 4 boneless skinless chicken leg quarters or thighs
 * 2 large eggs (beaten)
-* 
+* 1-2 cups panko breadcrumbs
+* 1/2 cup plain flour
+* 1/2 cup potato or rice flour
 
 ## Instructions
 
-1. First step
+1. Pound the boneless, skinless chicken thighs or leg quarters to ensure they are of even thickness. Salt evenly on all sides, and place on a wire rack in the fridge to dry brine for 1 hour, or ideally overnight.
+
+1. Set up a breading station of three shallow trays: one for the flour mixture, one for the egg wash, and one for the panko breadcrumbs. Take each chicken piece, and 
 
 ## Notes
 
