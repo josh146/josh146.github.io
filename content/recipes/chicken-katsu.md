@@ -32,7 +32,7 @@ length of the fry without worrying about overcooking the chicken).
    the excess drip off. Finally, press firmly into the panko crumbs, making sure the chicken is
    covered completely.
 
-1. 
+1. Meanwhile, add the vegetable oil to a deep, heavy pot (aim for about 3 inches of oil)
 
 ## Notes
 
