@@ -1,10 +1,9 @@
 Title: Smoked chocolate ice cream
 Slug: smoked-chocolate-ice-cream
 Date: 2026-12-12
-Category:
-Time:
-Servings:
-Tags:
+Category: Ice cream
+Time: 1 hour
+Servings: 1L
 Sticky: true
 Image: /images/recipes/smoked-chocolate-ice-cream.jpg
 
