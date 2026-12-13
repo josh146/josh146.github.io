@@ -29,7 +29,7 @@ flavour. If you would like it more smokey, you could choose to also smoke the ch
 
 ## Instructions
 
-1. Place the heavy cream 
+1. Place the heavy cream in a shallow dish. Place in a ziplock 
 
 1. Add the sugar, milk, and a pinch of salt to the saucepan. Using a paring knife scrape the vanilla
 seeds from the pod into the milk mixture, and add the pod as well. Warm the mixture on medium heat.
