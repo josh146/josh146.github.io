@@ -8,7 +8,8 @@ Tags:
 Sticky: true
 Image: /images/recipes/smoked-chocolate-ice-cream.jpg
 
-Introduce the recipe here.
+A smokey, dark, bittersweet chocolate ice cream that has the texture almost of mousse.
+The smoke really accentuates the fla
 
 ## Ingredients
 
