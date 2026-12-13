@@ -22,9 +22,17 @@ length of the fry without worrying about overcooking the chicken).
 
 ## Instructions
 
-1. Pound the boneless, skinless chicken thighs or leg quarters to ensure they are of even thickness. Salt evenly on all sides, and place on a wire rack in the fridge to dry brine for 1 hour, or ideally overnight.
+1. Pound the boneless, skinless chicken thighs or leg quarters to ensure they are of even thickness.
+   Salt evenly on all sides, and place on a wire rack in the fridge to dry brine for 1 hour, or
+   ideally overnight.
 
-1. Set up a breading station of three shallow trays: one for the flour mixture, one for the egg wash, and one for the panko breadcrumbs. Take each chicken piece, and 
+1. Set up a breading station of three shallow trays: one for the flour mixture, one for the egg
+   wash, and one for the panko breadcrumbs. One at a time, take each chicken piece and dredge it in
+   flour, pressing down firmly. Shake off the excess flour, and coat evenly with egg wash, letting
+   the excess drip off. Finally, press firmly into the panko crumbs, making sure the chicken is
+   covered completely.
+
+1. 
 
 ## Notes
 
