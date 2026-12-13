@@ -53,7 +53,7 @@ saucepan.
 until the custard thickens enough to coat the spatula.
 
 1. Strain the custard into the bowl with the chocolate ganache. Stir until cool, add the vanilla extract,
-then refrigerate to chill thoroughly, preferably overnight[ref]Due to the chocolate, this creme anglais will be [/ref].
+then refrigerate to chill thoroughly, preferably overnight[ref]Due to the chocolate, this creme anglais will be quite firmly set --- almost like a whipped [/ref].
 
 1. Remove the vanilla bean and freeze the custard in your ice cream maker according to the
 manufacturer’s instructions.
