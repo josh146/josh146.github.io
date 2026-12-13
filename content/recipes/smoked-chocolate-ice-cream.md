@@ -34,18 +34,20 @@ flavour. If you would like it more smokey, you could choose to also smoke the ch
    fill with smoke from your cold smoking gun. Use a mellower wood chip, such as oak or applewood,
    rather than something too strong like hickory. Seal, and leave for 10 minutes --- repeat 3 times.
 
-1. Warm 250ml of the cream with the cocoa powder in a medium saucepan, whisking to thoroughly blend the cocoa. Bring to a boil, then lower the heat and simmer for 30 seconds, whisking constantly.
+1. Warm 250ml of the cream with the cocoa powder in a medium saucepan, whisking to thoroughly blend
+   the cocoa. Bring to a boil, then lower the heat and simmer for 30 seconds, whisking constantly.
 
-2. Remove from the heat and add the chopped chocolate. Leave for a few minutes, and then stir gently to ensure the chocolate is fully melted and the mixture is smooth[ref]If the chocolate seizes (that is, it doesn't melt smoothly and the mixture looks grainy), you can use an immersion blender.[/ref]. Pour the mixture into a large bowl, scraping down the saucepan thorou
+1. Remove from the heat and add the chopped chocolate. Leave for a few minutes, and then stir gently
+to ensure the chocolate is fully melted and the mixture is smooth[ref]If the chocolate seizes
+(that is, it doesn't melt smoothly and the mixture looks grainy), you can use an immersion
+blender.[/ref]. Pour the mixture into a large bowl, scraping down the saucepan thoroughly, and
+set a mesh strainer on top.
 
-1. Add the sugar, milk, and a pinch of salt to the saucepan. Using a paring knife scrape the vanilla
-seeds from the pod into the milk mixture, and add the pod as well. Warm the mixture on medium heat.
-Once warm, turn off the stove, and cover and steep for at least an hour, or until you are satisfied
-with the flavor.
+1. Add the sugar, milk, and a pinch of salt to the same saucepan. Warm the mixture on medium heat.
 
-1. In a separate bowl, stir together the egg yolks. Rewarm the milk then gradually pour some of the
-milk into the yolks, whisking constantly as you pour. Scrape the warmed yolks and milk back into
-the saucepan.
+1. In a separate bowl, stir together the egg yolks. Gradually pour some of the warm milk mixture
+into the yolks, whisking constantly as you pour. Scrape the warmed yolks and milk back into the
+saucepan.
 
 1. Cook over low heat, stirring constantly and scraping the bottom with a heat-resistant spatula
 until the custard thickens enough to coat the spatula.
