@@ -2,13 +2,12 @@ Title: Chicken katsu
 Slug: chicken-katsu
 Date: 2026-12-12
 Category: japanese
-Time:
-Servings:
-Tags:
+Time: 1 hour
+Servings: 4 servings
 Sticky: true
 Image: /images/recipes/chicken-katsu.jpg
 
-Introduce the recipe here.
+A deliciously crunchy
 
 ## Ingredients
 
