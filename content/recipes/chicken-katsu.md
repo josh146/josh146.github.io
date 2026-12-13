@@ -32,7 +32,8 @@ length of the fry without worrying about overcooking the chicken).
    the excess drip off. Finally, press firmly into the panko crumbs, making sure the chicken is
    covered completely.
 
-1. Meanwhile, add the vegetable oil to a deep, heavy pot (aim for about 3-4 cm of oil), and heat it to 170-180
+1. Meanwhile, add the vegetable oil to a deep, heavy pot (aim for about 3-4 cm of oil), and heat it
+   to 170-180ºC. Fry 
 
 ## Notes
 
