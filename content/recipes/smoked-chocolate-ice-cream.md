@@ -9,9 +9,8 @@ Sticky: true
 Image: /images/recipes/smoked-chocolate-ice-cream.jpg
 
 A smokey, dark, bittersweet chocolate ice cream that has the texture almost of mousse. Based on
-David Lebovitz's [chocolate ice cream
-recipe](/cookbooks?recipe=Chocolate+ice+cream&book=The+Perfect+Scoop&tags=hide), the smoke brings
-almost an ethereal, campfire-like quantity to the ice cream.
+David Lebovitz's [chocolate ice cream recipe](/cookbooks?recipe=Chocolate+ice+cream&book=The+Perfect+Scoop&tags=hide),
+the smoke brings almost an ethereal, campfire-like quantity to the ice cream.
 
 In this recipe only the cream is smoked and then diluted and combined with the other ice cream base
 ingredients; this helps to balance the smokiness and make sure it doesn't overpower the chocolate
@@ -52,12 +51,11 @@ saucepan.
 1. Cook over low heat, stirring constantly and scraping the bottom with a heat-resistant spatula
 until the custard thickens enough to coat the spatula.
 
-1. Strain the custard into the bowl with the chocolate ganache. Stir until cool, add the vanilla extract,
-then refrigerate to chill thoroughly, preferably overnight[ref]Due to the chocolate, this creme anglais will be quite firmly set --- almost like a whipped [/ref].
+1. Strain the custard into the bowl with the chocolate ganache. Stir until cool, add the vanilla
+extract, then refrigerate to chill thoroughly, preferably overnight[ref]Due to the chocolate,
+this creme anglais will be quite firmly set --- almost like a whipped ganache --- when it comes
+out of the fridge.[/ref].
 
-1. Remove the vanilla bean and freeze the custard in your ice cream maker according to the
+1. Freeze the custard in your ice cream maker according to the
 manufacturer’s instructions.
 
-## Notes
-
-* Any notes
