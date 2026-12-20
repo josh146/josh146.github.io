@@ -100,11 +100,10 @@ Cook gently for a final 15 minutes.
 ### Salli
 
 1. While the lamb braises, peel the potatoes and cut them into thin matchsticks, about 2mm thick.
-A mandoline with a julienne blade makes this much quicker.[ref]This isn't the method from the book
-(which has its own salli recipe on page 173), just the usual way of making them.[/ref]
+A mandoline with a julienne blade makes this much quicker.
 
 1. Rinse the potato in a few changes of cold water until the water runs clear, to wash off the
-surface starch. Drain, then dry them as thoroughly as you can with a clean tea towel. Any water left
+surface starch. Drain, then dry them as thoroughly as you can with paper towel. Any water left
 on them will spit when they hit the oil.
 
 1. Heat the oil in a deep pan to 170ºC. Fry the potato in small batches, stirring to stop them
