@@ -36,13 +36,14 @@ halved to make 5 naan.
 * 3g (3/4 tsp) fine sea salt
 * 100g warm water (about 45ºC)
 * 55g whole-milk Greek yogurt (room temperature)
-* 22g (2 tbsp) ghee or unsalted butter (melted)
+* 30g ghee or unsalted butter (melted)
 
 ### Finishing
 
-* 28g (1 1/2 tbsp) ghee or unsalted butter (room temperature)
+* 30g ghee or salted butter (room temperature)
+* Pinch of garlic powder
 * Flaky salt
-* Chopped fresh cilantro
+* Chopped fresh coriander
 
 ## Steps
 
@@ -78,5 +79,5 @@ directly on the hot pizza steel and bake for 3 minutes, until puffed and blister
 for another 3 minutes. Roll out the next piece while the first one bakes.
 
 1. Transfer the naan to a plate and immediately brush with the roasted garlic butter. Sprinkle with
-flaky salt and cilantro. Repeat with the rest of the dough, stacking the finished naan under a tea
+flaky salt and coriander. Repeat with the rest of the dough, stacking the finished naan under a tea
 towel to keep them warm.
