@@ -71,10 +71,10 @@ the garlic is done, the steel has also had a good 45 minutes to heat through.[/r
 each). Gently round each piece, cover, and let rest for 15 minutes.
 
 1. While the dough rests, squeeze the roasted garlic cloves out of their skins into a small bowl and
-mash them with a fork. Add the room temperature ghee or butter and mash to a paste. Have a pastry
+mash them with a fork. Add the room temperature ghee or butter and mash to a paste. Add the chopped coriander and a pinch of Have a pastry
 brush ready.
 
-1. Roll one piece of dough out on a lightly floured surface to a round about 20cm wide. Place it
+1. Roll one piece of dough out on a lightly floured surface. Place it
 directly on the hot pizza steel and bake for 3 minutes, until puffed and blistered. Flip and bake
 for another 3 minutes. Roll out the next piece while the first one bakes.
 
