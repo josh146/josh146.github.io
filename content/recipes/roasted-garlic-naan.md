@@ -50,7 +50,7 @@ halved to make 5 naan.
 ### Dough
 
 1. In the bowl of a stand mixer fitted with the dough hook, mix the flour, yeast, and salt on low
-speed to combine (15-30 seconds). Add the water, yogurt, and melted ghee or butter, and mix until
+speed to combine. Add the water, yogurt, and melted ghee or butter, and mix until
 the dough comes together, about 4 minutes. Raise the speed to medium and mix for 3 minutes more.
 
 1. Transfer the dough to a lightly greased bowl, cover, and let rise until nearly doubled in size,
