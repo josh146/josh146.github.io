@@ -10,13 +10,13 @@ Timeline: Mix dough | 10m | Active; Rise (and roast garlic) | 75m | Wait; Divide
 
 Soft, blistered naan, brushed with roasted garlic butter the moment it comes out of the oven. A
 whole head of garlic for five naan might sound like a lot, but 45 minutes wrapped in foil turns the
-cloves soft, sweet, and spreadable --- nothing like the bite of raw garlic.
+cloves soft, sweet, and spreadable.
 
-Rather than cooking the naan in a skillet on the stove, I bake them directly on a hot pizza stone,
+Rather than cooking the naan in a skillet on the stove, I bake them directly on a hot pizza steel,
 which is enough to puff them up and char the bottoms in a few minutes a side.[ref]Naan is
 traditionally slapped onto the inside wall of a tandoor, a clay oven that can run well over 400ºC.
-A pizza stone at 200ºC is a long way off from that, but it still gets you the blisters.[/ref] It also
-means the garlic and the stone can share the oven.
+A pizza steel at 200ºC is a long way off from that, but it still gets you the blisters.[/ref] It also
+means the garlic and the steel can share the oven.
 
 Adapted from the [roasted garlic naan](/cookbooks/?book=Savory%20Baking&recipe=Roasted%20garlic%20naan)
 in Erin Jeanne McDowell's [Savory Baking](https://www.amazon.ca/Savory-Baking-Recipes-Breakfast-Everything/dp/035867140X),
@@ -35,7 +35,7 @@ halved to make 5 naan.
 * 3g (1 tsp) instant dry yeast
 * 3g (3/4 tsp) fine sea salt
 * 100g warm water (about 45ºC)
-* 56g whole-milk Greek yogurt (room temperature)
+* 55g whole-milk Greek yogurt (room temperature)
 * 22g (2 tbsp) ghee or unsalted butter (melted)
 
 ### Finishing
@@ -57,12 +57,12 @@ the dough comes together, about 4 minutes. Raise the speed to medium and mix for
 
 ### Roasted garlic
 
-1. While the dough rises, place a pizza stone on a rack in the oven and preheat to 200ºC.
+1. While the dough rises, place a pizza steel on a rack in the oven and preheat to 200ºC.
 
 1. Cut the top off the head of garlic to expose the cloves. Set it on a sheet of aluminium foil,
-pour a generous glug of olive oil over the top, and wrap it up. Roast alongside the pizza stone for
+pour a generous glug of olive oil over the top, and wrap it up. Roast alongside the pizza steel for
 45 minutes, until the cloves are soft and golden. Let cool until you can handle it.[ref]By the time
-the garlic is done, the stone has also had a good 45 minutes to heat through.[/ref]
+the garlic is done, the steel has also had a good 45 minutes to heat through.[/ref]
 
 ### Naan
 
@@ -74,7 +74,7 @@ mash them with a fork. Add the room temperature ghee or butter and mash to a pas
 brush ready.
 
 1. Roll one piece of dough out on a lightly floured surface to a round about 20cm wide. Place it
-directly on the hot pizza stone and bake for 3 minutes, until puffed and blistered. Flip and bake
+directly on the hot pizza steel and bake for 3 minutes, until puffed and blistered. Flip and bake
 for another 3 minutes. Roll out the next piece while the first one bakes.
 
 1. Transfer the naan to a plate and immediately brush with the roasted garlic butter. Sprinkle with
