@@ -6,7 +6,7 @@ Tags: curry, lamb
 Time: 3 hours
 Servings: 4-6 servings
 Image: /images/recipes/salli-boti.jpg
-Timeline: Caramelise onions | 30m | Active; Build the masala | 30m | Active; Braise | 90m | Wait; Finish (and make kachumber) | 15m | Active;
+Timeline: Caramelise onions | 30m | Active; Build the masala | 30m | Active; Braise | 90m | Wait; Finish (fry salli, make kachumber) | 20m | Active;
 
 A Parsi lamb curry: chunks of lamb braised low and slow in a sweet, sour, and spicy gravy, and
 traditionally finished with a big handful of salli (crunchy, matchstick-thin potato crisps). The
@@ -49,6 +49,12 @@ powder is similarly mild and gives the same deep red colour.[/ref]
 sugar instead.[/ref]
 * 1 tsp garam masala
 
+### Salli
+
+* 2 medium russet potatoes
+* Vegetable oil, for deep-frying
+* Fine salt
+
 ### Kachumber
 
 * 1/2 red onion (diced)
@@ -60,7 +66,6 @@ sugar instead.[/ref]
 
 ### To serve
 
-* Salli (fried potato sticks)
 * Naan or chapatis
 
 ## Steps
@@ -85,12 +90,26 @@ starts to separate from the sauce, around 15 minutes. If the pan starts to dry o
 fallen apart, add a splash of water.
 
 1. Top up with 100-200ml of water (just enough that the lamb is *just* covered), and turn the heat down low.
-Put the lid on at a slight angle so that some steam can escape, and simmer gently for 1.5;
+Put the lid on at a slight angle so that some steam can escape, and simmer gently for 1.5
 hours, until the lamb is very tender. Stir occasionally, and top up with a little water if the lamb
 starts to poke out above the liquid.
 
 1. Once the lamb is tender, remove the bones and stir in the vinegar, sugar, and garam masala.
 Cook gently for a final 15 minutes.
+
+### Salli
+
+1. While the lamb braises, peel the potatoes and cut them into thin matchsticks, about 2mm thick.
+A mandoline with a julienne blade makes this much quicker.[ref]This isn't the method from the book
+(which has its own salli recipe on page 173), just the usual way of making them.[/ref]
+
+1. Rinse the potato in a few changes of cold water until the water runs clear, to wash off the
+surface starch. Drain, then dry them as thoroughly as you can with a clean tea towel. Any water left
+on them will spit when they hit the oil.
+
+1. Heat the oil in a deep pan to 170ºC. Fry the potato in small batches, stirring to stop them
+clumping together, until golden and crisp, about 3-4 minutes. Lift out onto paper towel and salt
+immediately. They'll keep crisp for a few hours, so you can make them ahead.
 
 ### Kachumber
 
