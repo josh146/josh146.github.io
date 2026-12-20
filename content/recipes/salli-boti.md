@@ -74,18 +74,18 @@ bay leaves and fry for 1 minute, until they sizzle.
 minutes on medium-high heat, stirring regularly.
 
 1. Add the lamb pieces and the bones, and stir well. Turn the heat down a little and let them cook
-for 5 minutes, so the meat starts to release some moisture.
+for 5 minutes, to release some moisture.
 
 1. Stir in the garlic and ginger pastes and fry for 4-5 minutes, being careful not to let the
 garlic burn (add a little water if you need to). Add the chilli powder, turmeric, and salt and cook
 for 2 minutes.
 
-1. Tip in the chopped tomatoes and cook until they have completely broken down and you see the oil
-separate from the sauce, around 15 minutes. If the pan starts to dry out before the tomatoes have
+1. Add the chopped tomatoes and cook until they have completely broken down and the oil
+starts to separate from the sauce, around 15 minutes. If the pan starts to dry out before the tomatoes have
 fallen apart, add a splash of water.
 
-1. Top up with 150-200ml of water, so that the lamb is just covered, and turn the heat down low.
-Put the lid on at a slight angle so that some steam can escape, and simmer gently for 1&frac12;
+1. Top up with 100-200ml of water (just enough that the lamb is *just* covered), and turn the heat down low.
+Put the lid on at a slight angle so that some steam can escape, and simmer gently for 1.5;
 hours, until the lamb is very tender. Stir occasionally, and top up with a little water if the lamb
 starts to poke out above the liquid (but no more than you need, or the gravy will taste diluted).
 
