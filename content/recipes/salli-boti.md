@@ -87,7 +87,7 @@ fallen apart, add a splash of water.
 1. Top up with 100-200ml of water (just enough that the lamb is *just* covered), and turn the heat down low.
 Put the lid on at a slight angle so that some steam can escape, and simmer gently for 1.5;
 hours, until the lamb is very tender. Stir occasionally, and top up with a little water if the lamb
-starts to poke out above the liquid (but no more than you need, or the gravy will taste diluted).
+starts to poke out above the liquid.
 
 1. Once the lamb is tender, remove the bones and stir in the vinegar, sugar, and garam masala.
 Cook gently for a final 15 minutes.
