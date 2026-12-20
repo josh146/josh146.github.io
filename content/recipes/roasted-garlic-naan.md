@@ -6,7 +6,7 @@ Tags: naan, garlic, flatbread, bread
 Time: 2 hours
 Servings: 5 naan
 Image: /images/recipes/roasted-garlic-naan.jpg
-Timeline: Mix dough | 10m | Active; Rise (and roast garlic) | 75m | Wait; Divide and rest | 15m | Active; Roll and bake | 35m | Active;
+Timeline: Mix dough | 10m | Active; Rise (and roast garlic) | 75m | Wait; Divide and rest | 15m | Active; Roll and bake | 15m | Active;
 
 Soft, blistered naan, brushed with roasted garlic butter the moment it comes out of the oven. A
 whole head of garlic for five naan might sound like a lot, but 45 minutes wrapped in foil turns the
