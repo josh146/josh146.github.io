@@ -2,7 +2,7 @@ Title: Roasted garlic naan
 Slug: roasted-garlic-naan
 Date: 2026-12-19
 Category: Bread
-Tags: naan, garlic, flatbread, bread
+Tags: indian
 Time: 2 hours
 Servings: 5 naan
 Image: /images/recipes/roasted-garlic-naan.jpg
