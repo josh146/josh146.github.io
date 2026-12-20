@@ -10,7 +10,7 @@ Timeline: Caramelise onions | 30m | Active; Build the masala | 30m | Active; Bra
 
 A Parsi lamb curry: chunks of lamb braised low and slow in a sweet, sour, and spicy gravy, and
 traditionally finished with a big handful of salli (crunchy, matchstick-thin potato crisps). The
-jaggery and vinegar go in right at the end, which is what gives the gravy its tang.
+sugar and vinegar go in right at the end, which is what gives the gravy its tang.
 
 The onions take the most work. They need about 25 minutes over a fairly high heat, stirred often,
 to get properly caramelised without burning. After that it's mostly a case of leaving the lid on.
@@ -18,7 +18,7 @@ to get properly caramelised without burning. After that it's mostly a case of le
 I bought a bone-in leg of lamb rather than boneless, cut the meat off, and threw the bones into the
 pot as well. They add a bit of extra body to the gravy, and it seemed a shame to waste
 them[ref]They also make it a little harder to find the last pieces of lamb when serving. Fish the
-bones out before you add the vinegar and jaggery, or warn everyone.[/ref].
+bones out before you add the vinegar and sugar, or warn everyone.[/ref].
 
 Adapted from the [salli boti](/cookbooks/?book=Dishoom&recipe=Salli%20botti) in
 [Dishoom: From Bombay with Love](https://www.amazon.ca/dp/1408890674), by Shamil Thakrar, Kavi
@@ -45,7 +45,8 @@ powder is similarly mild and gives the same deep red colour.[/ref]
 * 2 tsp fine sea salt
 * 400g tin chopped tomatoes
 * 40ml distilled white vinegar
-* 35g jaggery
+* 1-2 tsp sugar[ref]The book uses 35g of jaggery. I didn't have any, so I used 1-2 tsp of regular
+sugar instead.[/ref]
 * 1 tsp garam masala
 
 ### Kachumber
@@ -88,7 +89,7 @@ Put the lid on at a slight angle so that some steam can escape, and simmer gentl
 hours, until the lamb is very tender. Stir occasionally, and top up with a little water if the lamb
 starts to poke out above the liquid (but no more than you need, or the gravy will taste diluted).
 
-1. Once the lamb is tender, remove the bones and stir in the vinegar, jaggery, and garam masala.
+1. Once the lamb is tender, remove the bones and stir in the vinegar, sugar, and garam masala.
 Cook gently for a final 15 minutes.
 
 ### Kachumber
