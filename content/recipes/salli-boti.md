@@ -17,8 +17,8 @@ to get properly caramelised without burning. After that it's mostly a case of le
 
 I bought a bone-in leg of lamb rather than boneless, cut the meat off, and threw the bones into the
 pot as well. They add a bit of extra body to the gravy, and it seemed a shame to waste
-them.[ref]They also make it a little harder to find the last pieces of lamb when serving. Fish the
-bones out before you add the vinegar and jaggery, or warn everyone.[/ref]
+them[ref]They also make it a little harder to find the last pieces of lamb when serving. Fish the
+bones out before you add the vinegar and jaggery, or warn everyone.[/ref].
 
 Adapted from the [salli boti](/cookbooks/?book=Dishoom&recipe=Salli%20botti) in
 [Dishoom: From Bombay with Love](https://www.amazon.ca/dp/1408890674), by Shamil Thakrar, Kavi
