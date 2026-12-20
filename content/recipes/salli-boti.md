@@ -22,7 +22,7 @@ bones out before you add the vinegar and sugar, or warn everyone.[/ref].
 
 Adapted from the [salli boti](/cookbooks/?book=Dishoom&recipe=Salli%20botti) in
 [Dishoom: From Bombay with Love](https://www.amazon.ca/dp/1408890674), by Shamil Thakrar, Kavi
-Thakrar, and Naved Nasir. I served it with [roasted garlic naan](/recipes/roasted-garlic-naan/)
+Thakrar, and Naved Nasir. I served it with [[roasted garlic naan]]
 and a quick kachumber salad on the side.
 
 ## Ingredients
@@ -95,7 +95,7 @@ starts to poke out above the liquid.
 1. Once the lamb is tender, remove the bones and stir in the vinegar, sugar, and garam masala.
 Cook gently for a final 15 minutes.
 
-   ![Salli boti braising](/images/recipes/salli-boti-braiser.jpg)
+    ![Salli boti braising](/images/recipes/salli-boti-braiser.jpg)
 
 ### Salli
 
