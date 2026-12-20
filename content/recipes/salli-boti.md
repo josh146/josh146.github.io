@@ -51,7 +51,7 @@ sugar instead.[/ref]
 
 ### Kachumber
 
-* 1/2 red onion (finely sliced)
+* 1/2 red onion (diced)
 * 1 large tomato (diced)
 * 1/3 cucumber (diced)
 * Large pinch of salt
