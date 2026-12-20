@@ -25,8 +25,6 @@ Adapted from the [salli boti](/cookbooks/?book=Dishoom&recipe=Salli%20botti) in
 Thakrar, and Naved Nasir. I served it with [roasted garlic naan](/recipes/roasted-garlic-naan/)
 and a quick kachumber salad on the side.
 
-![Salli boti braising](/images/recipes/salli-boti-braiser.jpg)
-
 ## Ingredients
 
 ### Salli boti
@@ -96,6 +94,8 @@ starts to poke out above the liquid.
 
 1. Once the lamb is tender, remove the bones and stir in the vinegar, sugar, and garam masala.
 Cook gently for a final 15 minutes.
+
+   ![Salli boti braising](/images/recipes/salli-boti-braiser.jpg)
 
 ### Salli
 
