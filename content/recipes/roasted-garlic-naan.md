@@ -67,7 +67,7 @@ the garlic is done, the steel has also had a good 45 minutes to heat through.[/r
 
 ### Naan
 
-1. Turn the dough out onto a lightly floured surface and divide into 5 equal pieces (about 80g
+1. Turn the dough out and divide into 5 equal pieces (about 80g
 each). Gently round each piece, cover, and let rest for 15 minutes.
 
 1. While the dough rests, squeeze the roasted garlic cloves out of their skins into a small bowl and
