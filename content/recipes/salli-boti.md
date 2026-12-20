@@ -70,8 +70,8 @@ sugar instead.[/ref]
 1. Warm a large braising dish over a medium-high heat and add the oil. Add the cinnamon stick and
 bay leaves and fry for 1 minute, until they sizzle.
 
-1. Add the red onions and cook until well caramelised, but still soft. This will take around 25
-minutes, and needs to be done over a reasonably high heat, stirring regularly.
+1. Add the red onions and cook until well caramelised, but still soft. Around 25
+minutes on medium-high heat, stirring regularly.
 
 1. Add the lamb pieces and the bones, and stir well. Turn the heat down a little and let them cook
 for 5 minutes, so the meat starts to release some moisture.
