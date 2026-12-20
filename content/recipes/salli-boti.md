@@ -107,7 +107,7 @@ surface starch. Drain, then dry them as thoroughly as you can with paper towel. 
 on them will spit when they hit the oil.
 
 1. Heat the oil in a deep pan to 170ºC. Fry the potato in small batches, stirring to stop them
-clumping together, until golden and crisp, about 3-4 minutes. Lift out onto paper towel and salt
+clumping together, until golden and crisp, about 2-4 minutes. Lift out onto paper towel and salt
 immediately. They'll keep crisp for a few hours, so you can make them ahead.
 
 ### Kachumber
