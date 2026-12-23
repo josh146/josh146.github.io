@@ -32,10 +32,10 @@ software at [Xanadu](https://xanadu.ai), a Toronto-based quantum photonic hardwa
   In the past, my research took me from [quantum machine learning](https://quantum-journal.org/papers/q-2020-05-25-269/) to [quantum gradients](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.99.032331)
   to [quantum software](https://www.nature.com/articles/s41586-021-03202-1).
 
-* I also enjoy science writing and communication, and have written an undergraduate textbook on
+* I also enjoy writing and communication, and have written an undergraduate textbook on
   [computational quantum
   mechanics](https://www.amazon.com/Computational-Quantum-Mechanics-Joshua-Izaac/dp/331999929X).
-  Check out more content I have authored over on [PennyLane.ai](https://pennylane.ai/profile/josh/contributions).
+  My [writings on food](https://iza.ac/posts/) have been featured in the [New Yorker](https://www.newyorker.com/culture/goings-on/mark-morriss-summer-season). Check out more content I have authored over on [PennyLane.ai](https://pennylane.ai/profile/josh/contributions).
 
 
 <div class="row d-flex align-items-end">

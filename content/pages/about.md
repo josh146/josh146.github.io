@@ -5,7 +5,7 @@ Description: I'm a computational quantum physicist, former software developer, a
 Masthead: /images/about-masthead.svg
 MastheadStyle: plain
 
-I'm a computational quantum physicist, [former quantum software developer](https://github.com/josh146),
+I'm a computational quantum physicist, [former quantum software developer](https://github.com/josh146) and Director of Product,
 and current Senior Staff Quantum Scientist, working to build accessible, open-source quantum
 software at [Xanadu](https://xanadu.ai). This includes:
 
