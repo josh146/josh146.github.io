@@ -80,7 +80,7 @@ In addition to research and programming, I also enjoy writing and communication.
 Procrastination during my PhD resulted in my writing being featured in [Australian
 Geographic](https://www.australiangeographic.com.au/news/2015/10/why-do-female-birds-sing-%281/) and
 [Science](https://www.sciencemag.org/news/2016/01/people-take-more-risks-when-wearing-helmets-potentially-negating-safety-benefits), and culminated in an undergraduate textbook for
-[computational quantum mechanics](https://www.amazon.com/Computational-Quantum-Mechanics-Joshua-Izaac/dp/331999929X). My wrti
+[computational quantum mechanics](https://www.amazon.com/Computational-Quantum-Mechanics-Joshua-Izaac/dp/331999929X). My [writings on food](https://iza.ac/posts/) have been featured in
 
 <div class="card">
     <div class="row mx-auto my-3  d-flex align-items-center">
