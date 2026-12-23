@@ -60,7 +60,7 @@ involved in the wider quantum software community:
   create an accessible quantum technology ecosystem.
 
 - I co-organized the [Quantum Software 2.0](https://sites.google.com/view/quantum-software-2-0) workshop at IEEE Quantum Week 2024 (and its follow ups,
-  [Quantum Software 2.1](https://sites.google.com/view/quantum-software-workshop-2025) and Quantum Software 2.6, at IEEE
+  [Quantum Software 2.1](https://sites.google.com/view/quantum-software-workshop-2025) and [Quantum Software 2.6](https://sites.google.com/view/quantum-software-workshop-2026), at IEEE
   Quantum Week 2025).
 
 Before joining Xanadu, I completed my PhD in quantum computation from the
@@ -70,7 +70,7 @@ working mostly with Fortran and Python.
 
 Since then, my research interests have shifted over the years. Until about 2022, my focus was on
 quantum machine learning and quantum gradient methods. In particular, exploring how we can
-[compute analytic quantum gradients on hardware](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.99.032331) and [generalizing this result](https://quantum-journal.org/papers/q-2022-03-30-677/), [taking advantage of thequantum
+[compute analytic quantum gradients on hardware](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.99.032331) and [generalizing this result](https://quantum-journal.org/papers/q-2022-03-30-677/), [taking advantage of the quantum
 geometry to improve optimization](https://quantum-journal.org/papers/q-2020-05-25-269/), and
 [use machine learning to design](https://iopscience.iop.org/article/10.1088/2058-9565/aaf59e/meta)
 [better](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.100.012326) [photonic states](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.100.022341). Since then, my research has shifted to exploring [hybrid quantum-classical
