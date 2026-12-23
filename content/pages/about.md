@@ -101,7 +101,7 @@ machine learning literature, including the [quantum natural gradient](https://pe
 [frugal shot optimization](https://pennylane.ai/qml/demos/tutorial_rosalin.html),
 [quantum backpropagation](https://pennylane.ai/qml/demos/tutorial_backprop.html),
 [Gaussian boson sampling](https://pennylane.ai/qml/demos/tutorial_gbs.html)
-and many others. I've also been lucky enough to give talks on quantum computing at broader conferences such as [FOSDEM](https://fosdem.org)
+and many others. I've also been lucky enough to give talks on quantum computing at broader tech conferences such as [FOSDEM](https://fosdem.org)
 and [PyCon](https://us.pycon.org/2021/).
 
 
