@@ -6,7 +6,7 @@ Masthead: /images/about-masthead.svg
 MastheadStyle: plain
 
 I'm a computational quantum physicist, [former quantum software developer](https://github.com/josh146),
-and current Senior Staff Quantim Scientist of Product, working to build accessible, open-source quantum
+and current Senior Staff Quantum Scientist, working to build accessible, open-source quantum
 software at [Xanadu](https://xanadu.ai). This includes:
 
 <div class="card-deck mx-1">
