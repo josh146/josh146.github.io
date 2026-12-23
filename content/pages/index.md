@@ -20,7 +20,7 @@ software at [Xanadu](https://xanadu.ai), a Toronto-based quantum photonic hardwa
 ## At a glance:
 
 * I am a Senior Staff Quantum Scientist at Xanadu, where I work on pathfinding and developing innovative quantum software. As part of my work at Xanadu, I helped create [PennyLane](https://pennylane.ai/) an( open-source quantum software ecosystem for designing, compiling, and
-  analyzing meaningful quantum algorithms), Catalyst (an MLIR and LLVM compiler for quantum programs), and Backline (a low-latency .
+  analyzing meaningful quantum algorithms), [Catalyst](https://xanadu.ai/products/catalyst/) (an MLIR and LLVM compiler for quantum programs), and [Backline](https://xanadu.ai/products/backline/) (an open compilation and low-latency runtime platform for executing quantum programs across CPUs, GPUs, FPGAs, and QPUs at microsecond speeds).
 
 * I hold a PhD in quantum computation from the [University of Western
   Australia](https://www.uwa.edu.au/research/ems-research-clusters/quantum-information-simulation-and-algorithms),
