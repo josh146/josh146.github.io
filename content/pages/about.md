@@ -59,8 +59,8 @@ involved in the wider quantum software community:
 - I am a supporter and former advisory board member for the [Unitary Foundation](https://unitary.fund), a non-profit working to
   create an accessible quantum technology ecosystem.
 
-- I co-organized the [Quantum Software 2.0](https://sites.google.com/view/quantum-software-2-0) workshop at IEEE Quantum Week 2024 (and its follow up,
-  [Quantum Software 2.1](https://sites.google.com/view/quantum-software-workshop-2025), at IEEE
+- I co-organized the [Quantum Software 2.0](https://sites.google.com/view/quantum-software-2-0) workshop at IEEE Quantum Week 2024 (and its follow ups,
+  [Quantum Software 2.1](https://sites.google.com/view/quantum-software-workshop-2025) and Quantum Software 2.6, at IEEE
   Quantum Week 2025).
 
 Before joining Xanadu, I completed my PhD in quantum computation from the
