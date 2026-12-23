@@ -26,7 +26,7 @@ software at [Xanadu](https://xanadu.ai), a Toronto-based quantum photonic hardwa
   Australia](https://www.uwa.edu.au/research/ems-research-clusters/quantum-information-simulation-and-algorithms),
   with a focus on quantum graph algorithms and numerical simulation.
 
-* My current research interests include [hybrid compilation](https://arxiv.org/abs/2504.12449) of [dynamic, structured quantum programs](https://arxiv.org/abs/2609.16171).
+* My current research interests include [hybrid compilation](https://arxiv.org/abs/2504.12449) of [dynamic, structured quantum programs](https://arxiv.org/abs/2609.16171) and low-latency execution of quantum error correction workflows.
   In the past, my research took me from [quantum machine learning](https://quantum-journal.org/papers/q-2020-05-25-269/) to [quantum gradients](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.99.032331)
   to [quantum software](https://www.nature.com/articles/s41586-021-03202-1).
 
