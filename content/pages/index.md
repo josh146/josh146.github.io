@@ -7,7 +7,7 @@ MastheadStyle: plain
 
 
 I'm a [computational quantum physicist](https://scholar.google.com/citations?user=pEj09c4AAAAJ),
-[former quantum software developer](https://github.com/josh146), and current Senior Staff Quantim Scientist, working to build accessible, open-source quantum
+[former quantum software developer](https://github.com/josh146), and current Senior Staff Quantum Scientist, working to build accessible, open-source quantum
 software at [Xanadu](https://xanadu.ai), a Toronto-based quantum photonic hardware company.
 
 
@@ -21,7 +21,7 @@ software at [Xanadu](https://xanadu.ai), a Toronto-based quantum photonic hardwa
 
 * I am a Senior Staff Quantum Scientist at Xanadu, where I work on pathfinding and developing innovative quantum software.
 
-- As part of my work at Xanadu, I helped create [PennyLane](https://pennylane.ai/) an( open-source quantum software ecosystem for designing, compiling, and
+- As part of my work at Xanadu, I helped create [PennyLane](https://pennylane.ai/) (an open-source quantum software ecosystem for designing, compiling, and
   analyzing meaningful quantum algorithms), [Catalyst](https://xanadu.ai/products/catalyst/) (an MLIR and LLVM compiler for quantum programs), and [Backline](https://xanadu.ai/products/backline/) (an open compilation and low-latency runtime platform for executing quantum programs across CPUs, GPUs, FPGAs, and QPUs at microsecond speeds). I was previously leading strategy and roadmap for PennyLane and [PennyLane.ai](https://pennylane.ai).
 
 * I hold a PhD in quantum computation from the [University of Western
