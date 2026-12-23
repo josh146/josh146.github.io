@@ -73,15 +73,14 @@ quantum machine learning and quantum gradient methods. In particular, exploring 
 [compute analytic quantum gradients on hardware](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.99.032331) and [generalizing this result](https://quantum-journal.org/papers/q-2022-03-30-677/), [taking advantage of the quantum
 geometry to improve optimization](https://quantum-journal.org/papers/q-2020-05-25-269/), and
 [use machine learning to design](https://iopscience.iop.org/article/10.1088/2058-9565/aaf59e/meta)
-[better](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.100.012326) [photonic states](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.100.022341). Since then, my research has shifted to exploring [hybrid quantum-classical
-compilation in the context of structured, dynamic programs](https://arxiv.org/abs/2504.12449). 
+[better](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.100.012326) [photonic states](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.100.022341). Since then, my research has shifted to exploring [hybrid compilation](https://arxiv.org/abs/2504.12449) of [dynamic, structured quantum programs](https://arxiv.org/abs/2609.16171) and low-[latency execution](https://arxiv.org/abs/2609.09270) of [quantum error correction workflows](https://arxiv.org/abs/2611.16271). . 
 For more details, see my [publication list](https://scholar.google.com/citations?user=pEj09c4AAAAJ).
 
-In addition to research and programming, I also enjoy science writing and communication.
+In addition to research and programming, I also enjoy writing and communication.
 Procrastination during my PhD resulted in my writing being featured in [Australian
 Geographic](https://www.australiangeographic.com.au/news/2015/10/why-do-female-birds-sing-%281/) and
 [Science](https://www.sciencemag.org/news/2016/01/people-take-more-risks-when-wearing-helmets-potentially-negating-safety-benefits), and culminated in an undergraduate textbook for
-[computational quantum mechanics](https://www.amazon.com/Computational-Quantum-Mechanics-Joshua-Izaac/dp/331999929X).
+[computational quantum mechanics](https://www.amazon.com/Computational-Quantum-Mechanics-Joshua-Izaac/dp/331999929X). My wrti
 
 <div class="card">
     <div class="row mx-auto my-3  d-flex align-items-center">
