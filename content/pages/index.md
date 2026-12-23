@@ -7,7 +7,7 @@ MastheadStyle: plain
 
 
 I'm a [computational quantum physicist](https://scholar.google.com/citations?user=pEj09c4AAAAJ),
-[former quantum software developer](https://github.com/josh146), and current Director of Product, working to build accessible, open-source quantum
+[former quantum software developer](https://github.com/josh146), and current Senior Staff Quantim Scientist, working to build accessible, open-source quantum
 software at [Xanadu](https://xanadu.ai), a Toronto-based quantum photonic hardware company.
 
 
@@ -19,7 +19,7 @@ software at [Xanadu](https://xanadu.ai), a Toronto-based quantum photonic hardwa
 
 ## At a glance:
 
-* I am the Director of Product at Xanadu, where I lead the roadmap and strategy for [PennyLane](https://pennylane.ai/),
+* I am a Senior Staff Quantum Scientist at Xanadu, where I for [PennyLane](https://pennylane.ai/),
   an open-source quantum software ecosystem for designing, compiling, and
   analyzing meaningful quantum algorithms.
 
