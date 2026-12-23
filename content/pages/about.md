@@ -59,11 +59,13 @@ involved in the wider quantum software community:
 - I am a supporter and former advisory board member for the [Unitary Foundation](https://unitary.fund), a non-profit working to
   create an accessible quantum technology ecosystem.
 
-- 
+- I am a founding creator of [jeff](https://github.com/unitaryfoundation/jeff), a structured, extensible, and simple interchange format for quantum compilers.
 
 - I co-organized the [Quantum Software 2.0](https://sites.google.com/view/quantum-software-2-0) workshop at IEEE Quantum Week 2024 (and its follow ups,
   [Quantum Software 2.1](https://sites.google.com/view/quantum-software-workshop-2025) and [Quantum Software 2.6](https://sites.google.com/view/quantum-software-workshop-2026), at IEEE
   Quantum Week 2025).
+
+- 
 
 Before joining Xanadu, I completed my PhD in quantum computation from the
 [University of Western Australia](https://www.uwa.edu.au/research/ems-research-clusters/quantum-information-simulation-and-algorithms), with a focus on graph algorithms. A large component
